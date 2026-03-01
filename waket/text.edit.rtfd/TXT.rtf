@@ -1,0 +1,439 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2639
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fswiss\fcharset0 ArialMT;\f1\fnil\fcharset0 Menlo-Regular;}
+{\colortbl;\red255\green255\blue255;\red17\green142\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c63529\c100000;\cssrgb\c0\c0\c0;}
+{\info
+{\title Origins}}\vieww13440\viewh7800\viewkind0
+\deftab720
+{\*\background {\shp{\*\shpinst\shpleft0\shptop0\shpright0\shpbottom0\shpfhdr0\shpbxmargin\shpbymargin\shpwr0\shpwrk0\shpfblwtxt1\shpz0\shplid1025{\sp{\sn shapeType}{\sv 1}}{\sp{\sn fFlipH}{\sv 0}}{\sp{\sn fFlipV}{\sv 0}}{\sp{\sn fillColor}{\sv 0}}{\sp{\sn fFilled}{\sv 1}}{\sp{\sn lineWidth}{\sv 0}}{\sp{\sn fLine}{\sv 0}}{\sp{\sn bWMode}{\sv 9}}{\sp{\sn fBackground}{\sv 1}}}}}
+\pard\pardeftab720\qc\partightenfactor0
+
+\f0\fs24 \cf2 \cb3 \expnd0\expndtw0\kerning0
+\outl0\strokewidth0 \strokec2 \
+\pard\pardeftab720\partightenfactor0
+
+\f1\fs22 \cf2 <!DOCTYPE html>\
+<html lang="es">\
+<head>\
+<meta charset="UTF-8">\
+<meta name="viewport" content="width=device-width, initial-scale=1.0">\
+\
+<title>WACKED</title>\
+\
+<style>\
+\
+body\{\
+margin:0;\
+font-family:Arial, Helvetica, sans-serif;\
+background:black;\
+color:white;\
+\}\
+\
+/* HEADER */\
+\
+header\{\
+display:flex;\
+justify-content:space-between;\
+align-items:center;\
+padding:15px;\
+border-bottom:1px solid #222;\
+\}\
+\
+.logo\{\
+font-size:42px;\
+font-weight:900;\
+letter-spacing:6px;\
+color:#00aaff;\
+\}\
+\
+.menu button\{\
+background:black;\
+color:white;\
+border:1px solid white;\
+padding:6px 10px;\
+margin-left:5px;\
+cursor:pointer;\
+\}\
+\
+/* HERO */\
+\
+.hero\{\
+\
+height:300px;\
+\
+display:flex;\
+justify-content:center;\
+align-items:center;\
+\
+font-size:60px;\
+font-weight:900;\
+\
+background:\
+linear-gradient(\
+to right,\
+black,\
+#001133\
+);\
+\
+\}\
+\
+/* SECTION */\
+\
+.section\{\
+display:none;\
+padding:20px;\
+animation:fade 0.2s;\
+\}\
+\
+.active\{\
+display:block;\
+\}\
+\
+@keyframes fade\{\
+from\{opacity:0\}\
+to\{opacity:1\}\
+\}\
+\
+/* GRID */\
+\
+.products\{\
+\
+display:grid;\
+\
+grid-template-columns:\
+repeat(auto-fit,minmax(220px,1fr));\
+\
+gap:20px;\
+\
+\}\
+\
+.product\{\
+\
+border:1px solid #222;\
+\
+background:#050505;\
+\
+padding:10px;\
+\
+transition:0.2s;\
+\
+\}\
+\
+.product:hover\{\
+\
+transform:scale(1.05);\
+\
+border:1px solid #00aaff;\
+\
+\}\
+\
+.product img\{\
+width:100%;\
+\}\
+\
+/* POPUP PRODUCTO */\
+\
+.popup\{\
+\
+position:fixed;\
+\
+top:0;\
+left:0;\
+right:0;\
+bottom:0;\
+\
+background:rgba(0,0,0,0.9);\
+\
+display:none;\
+\
+justify-content:center;\
+align-items:center;\
+\
+\}\
+\
+.box\{\
+\
+background:black;\
+\
+padding:20px;\
+\
+border:1px solid white;\
+\
+width:300px;\
+\
+\}\
+\
+select\{\
+width:100%;\
+margin-top:5px;\
+\}\
+\
+.buy\{\
+width:100%;\
+margin-top:5px;\
+\}\
+\
+/* FOOTER */\
+\
+footer\{\
+border-top:1px solid #222;\
+padding:20px;\
+margin-top:40px;\
+\}\
+\
+</style>\
+\
+</head>\
+\
+<body>\
+\
+<header>\
+\
+<div class="logo">WACKED</div>\
+\
+<div class="menu">\
+\
+<button onclick="show('inicio')">\
+Inicio\
+</button>\
+\
+<button onclick="show('c1')">\
+Colecci\'f3n 1\
+</button>\
+\
+<button onclick="show('c2')">\
+Colecci\'f3n 2\
+</button>\
+\
+</div>\
+\
+</header>\
+\
+\
+<div class="hero">\
+STREETWEAR\
+</div>\
+\
+\
+<div id="inicio"\
+class="section active">\
+\
+<h2>Sobre la marca</h2>\
+\
+<p>\
+\
+Wacked streetwear colombia.\
+\
+Dise\'f1o exclusivo.\
+Ediciones limitadas.\
+\
+</p>\
+\
+</div>\
+\
+\
+\
+<div id="c1"\
+class="section">\
+\
+<h2>Colecci\'f3n 1</h2>\
+\
+<div class="products">\
+\
+<div class="product"\
+onclick="openProd('Prenda 1')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 1</p>\
+\
+</div>\
+\
+<div class="product"\
+onclick="openProd('Prenda 2')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 2</p>\
+\
+</div>\
+\
+<div class="product"\
+onclick="openProd('Prenda 3')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 3</p>\
+\
+</div>\
+\
+</div>\
+\
+</div>\
+\
+\
+\
+<div id="c2"\
+class="section">\
+\
+<h2>Colecci\'f3n 2</h2>\
+\
+<div class="products">\
+\
+<div class="product"\
+onclick="openProd('Prenda 1')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 1</p>\
+\
+</div>\
+\
+<div class="product"\
+onclick="openProd('Prenda 2')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 2</p>\
+\
+</div>\
+\
+<div class="product"\
+onclick="openProd('Prenda 3')">\
+\
+<img src="https://via.placeholder.com/300">\
+\
+<p>Prenda 3</p>\
+\
+</div>\
+\
+</div>\
+\
+</div>\
+\
+\
+\
+<div class="popup"\
+id="pop">\
+\
+<div class="box">\
+\
+<h3 id="name"></h3>\
+\
+<select>\
+<option>XS</option>\
+<option>S</option>\
+<option>M</option>\
+<option>L</option>\
+<option>XL</option>\
+</select>\
+\
+<button\
+class="buy"\
+onclick="whatsapp()">\
+\
+Comprar por WhatsApp\
+\
+</button>\
+\
+<button\
+class="buy"\
+onclick="nequi()">\
+\
+Pagar por Nequi\
+\
+</button>\
+\
+<button\
+class="buy"\
+onclick="closePop()">\
+\
+Cerrar\
+\
+</button>\
+\
+</div>\
+\
+</div>\
+\
+\
+\
+<footer>\
+\
+Instagram:\
+Wacked_streetwear_\
+\
+<br>\
+\
+TikTok:\
+Wacked_streetwear_\
+\
+<br>\
+\
+WhatsApp / Nequi:\
+3112023101\
+\
+</footer>\
+\
+\
+\
+<script>\
+\
+let p="";\
+\
+function show(id)\{\
+\
+document\
+.querySelectorAll(".section")\
+.forEach(\
+s=>s.classList.remove("active")\
+);\
+\
+document\
+.getElementById(id)\
+.classList.add("active");\
+\
+\}\
+\
+function openProd(name)\{\
+\
+p=name;\
+\
+document\
+.getElementById("pop")\
+.style.display="flex";\
+\
+document\
+.getElementById("name")\
+.textContent=name;\
+\
+\}\
+\
+function closePop()\{\
+\
+document\
+.getElementById("pop")\
+.style.display="none";\
+\
+\}\
+\
+function whatsapp()\{\
+\
+window.open(\
+"https://wa.me/573112023101?text=Hola quiero comprar "+p\
+);\
+\
+\}\
+\
+function nequi()\{\
+\
+alert(\
+"Pagar al Nequi: 3112023101"\
+);\
+\
+\}\
+\
+</script>\
+\
+</body>\
+</html>}
